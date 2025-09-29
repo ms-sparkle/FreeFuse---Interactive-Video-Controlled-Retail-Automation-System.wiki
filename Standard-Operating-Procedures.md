@@ -1,92 +1,92 @@
 Documents for all standard operating procedures and best practices.
 
 # PR and branching strategy - Automation Team
-1. Branch Strategy 
+## 1. Branch Strategy 
 
-main 
+### main 
 
-Purpose: Stable, deployable code 
+<b>Purpose: </b>Stable, deployable code 
 
-Notes: Only merge fully tested features from dev. No direct pushes. 
+<b>Notes:</b> Only merge fully tested features from dev. No direct pushes. 
 
-dev 
+### dev
 
-Purpose: Integration branch 
+<b>Purpose: </b>Integration branch 
 
-Notes: All features are merged here first. Keep stable enough for digital twin testing. 
+<b>Notes:<b> All features are merged here first. Keep stable enough for digital twin testing. 
 
-feature/<name> 
+### feature/"name"
 
-Purpose: One per feature or bug 
+<b>Purpose: </b>One per feature or bug 
 
-hotfix/<name> 
+### hotfix/"name"
 
-Purpose: Urgent fixes to main 
+<b>Purpose:</b> Urgent fixes to main 
 
-Guidelines: 
+### Guidelines: 
 
-Branch names use lowercase and hyphens. 
+* Branch names use lowercase and hyphens. 
 
-Keep feature branches small and focused. 
+* Keep feature branches small and focused. 
 
-Delete feature branches after merge. 
+* Delete feature branches after merge. 
 
-2. Pull Request (PR) Rules 
+## 2. Pull Request (PR) Rules 
 
 Base branch: dev (except hotfixes → main) 
 Review: At least 1 team member must approve 
 
-Checklist for PRs: 
+### Checklist for PRs: 
 
-Small, focused, single feature/bug 
+* Small, focused, single feature/bug 
 
-Includes description, testing steps, and risks (use template below) 
+* Includes description, testing steps, and risks (use template below) 
 
-Code works on digital twin (or actual hardware if available) 
+* Code works on digital twin (or actual hardware if available) 
 
-Follows naming conventions and formatting rules 
+* Follows naming conventions and formatting rules 
 
-No direct pushes to main 
+* No direct pushes to main 
 
-PR Template: 
+### PR Template: 
 
 Feature: <Short description> 
 Linked Task/Issue: #<number if applicable> 
  
 Testing Steps: 
-- Step 1: Run the digital twin 
-- Step 2: Trigger the video choice 
-- Step 3: Verify shelf light and signage 
+1. Run the digital twin 
+2. Trigger the video choice 
+3. Verify shelf light and signage 
  
 Notes / Risks: 
 - Any known issues or edge cases 
 
-3. Commit Guidelines 
+## 3. Commit Guidelines 
 
-Keep commits small and meaningful 
+* Keep commits small and meaningful 
 
-Use present tense: 
+* Use present tense: 
 
-✅ Add branching logic for FreeFuse choices 
+* Add branching logic for FreeFuse choices 
 
-✅ Fix demo lock unlock sequence 
+* Fix demo lock unlock sequence 
 
-Optional: reference tasks: #23 
+* Optional: reference tasks: #23 
 
-4. Workflow Example 
+## 4. Workflow Example 
 
-Create a feature branch: 
+1. Create a feature branch: 
 
-git checkout -b feature/video-branching 
+2. git checkout -b feature/video-branching 
 
-Implement and test feature on digital twin 
+3. Implement and test feature on digital twin 
 
-Push branch and open PR to dev 
+4. Push branch and open PR to dev 
 
-git push origin feature/video-branching 
+5. git push origin feature/video-branching 
 
-PR review → approval → merge into dev 
+6. PR review → approval → merge into dev 
 
-Regularly merge dev → main when ready for demo 
+7. Regularly merge dev → main when ready for demo 
 
  
