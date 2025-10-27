@@ -8,23 +8,6 @@
 * * brew install jq 
 * * curl "http://localhost:3000/search?q=moisturizer" | jq 
 
-## New backend structure: 
-services/ 
-
-└── api/ 
-
-    ├── index.js     # creates local port 
-
-    ├── routes/ 
-
-    │   └── search.js     # runs the search query 
-
-    └── database/ 
-
-        ├── init.js       # initializes virtual table 
-
-        └── capstone.db.   # database 
-
 ## Index.js, init.js, search.js functionality
 
 ### **init.js** - prepares the database and FTS5 search table 
